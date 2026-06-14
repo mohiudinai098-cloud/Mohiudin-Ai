@@ -1,0 +1,8 @@
+{
+  "name": "Remix: The Gentleman\u0027s Cut",
+  "description": "Premium men\u0027s barbershop website featuring online style booking, services, and elegant grooming templates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
